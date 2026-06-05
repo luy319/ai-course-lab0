@@ -7,4 +7,4 @@
 **Student ID:** [75732028]
 
 ## Repository Description
-This repository contains lab exercises, assignments, Python scripts, and Jupyter notebooks for  Introduction to Artificial Intelligence course.
+This repository contains lab exercises, assignments, Python scripts, and Jupyter notebooks for the Introduction to Artificial Intelligence course.
